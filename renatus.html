@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Renatus</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #fdf6f0;
+      padding: 30px;
+    }
+    h1 {
+      font-family: 'Quicksand', sans-serif;
+      color: #000000;
+      font-size: 32px;
+    }
+    .nav {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .dropdown {
+      position: relative;
+      display: inline-block;
+      width: 80%;
+      margin: 12px 0;
+    }
+    .dropbtn {
+      width: 100%;
+      padding: 15px;
+      background-color: #ffd6e0;
+      color: #5a5a5a;
+      text-decoration: none;
+      border-radius: 10px;
+      font-size: 18px;
+      box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+      transition: background-color 0.3s;
+      cursor: pointer;
+      border: none;
+      text-align: left;
+    }
+    .dropbtn:hover {
+      background-color: #ffc1cc;
+    }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #ffeef2;
+      min-width: 100%;
+      box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+      border-radius: 10px;
+      z-index: 1;
+      top: 100%;
+      left: 0;
+      text-align: left;
+      padding: 15px;
+    }
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+    .dropdown-content a {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+      padding: 5px;
+      border-radius: 8px;
+    }
+    .dropdown-content a:hover {
+      background-color: #fddde6;
+    }
+    .dropdown-content h3 {
+      margin-top: 0;
+      color: #6d9dc5;
+    }
+    .dropdown-content p {
+      margin: 10px 0;
+      color: #5a5a5a;
+    }
+    footer {
+      margin-top: 30px;
+      font-size: 14px;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome to Renatus 👋</h1>
+  <p><i>"Learn. Choose. Live Better."</i></p>
+
+  <div class="nav">
+    <div class="dropdown">
+      <button class="dropbtn">📖 Interactive Stories</button>
+      <div class="dropdown-content">
+        <a href="story1.html">
+          <h3>Story 1: The Journey Begins</h3>
+        </a>
+        <a href="story2.html">
+          <h3>Story 2: Choices and Consequences</h3>
+         
+        </a>
+        <a href="story3.html">
+          <h3>Story 3: The Turning Point</h3>
+                  </a>
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <button class="dropbtn">❓ Quiz Time</button>
+      <div class="dropdown-content">
+        <a href="quiz1.html">
+          <h3>Quiz 1: Understanding Risks</h3>
+          <p>Test your knowledge about the risks associated with various substances and their effects on the body.</p>
+        </a>
+        <a href="quiz2.html">
+          <h3>Quiz 2: Decision Making</h3>
+          <p>Evaluate scenarios to determine the best choices in situations involving peer pressure and substance offers.</p>
+        </a>
+        <a href="quiz3.html">
+          <h3>Quiz 3: Peer Pressure</h3>
+          <p>Assess your ability to recognize and resist peer pressure in different social settings.</p>
+        </a>
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <button class="dropbtn">🎭 Roleplay Adventure</button>
+      <div class="dropdown-content">
+        <a href="scenario1.html">
+          <h3>Scenario 1: Party Dilemma</h3>
+          <p>Roleplay a situation where you're offered substances at a party and decide how to respond.</p>
+        </a>
+        <a href="scenario2.html">
+          <h3>Scenario 2: School Challenges</h3>
+          <p>Navigate a school environment where friends are experimenting with drugs, and determine your stance.</p>
+        </a>
+        <a href="scenario3.html">
+          <h3>Scenario 3: Online Encounters</h3>
+          <p>Handle an online interaction where someone encourages substance use, and choose your response.</p>
+        </a>
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <button class="dropbtn">🧠 Learn About Drugs</button>
+      <div class="dropdown-content">
+        <a href="drug-facts.html">
+          <h3>Drug Facts</h3>
+          <p>Information about various substances, their street names, and their effects on the body and mind.</p>
+        </a>
+        <a href="health-impacts.html">
+          <h3>Health Impacts</h3>
+          <p>Detailed insights into how drug use affects physical and mental health, including long-term consequences.</p>
+        </a>
+        <a href="myths.html">
+          <h3>Myth vs. Reality</h3>
+          <p>Debunk common myths about drug use and present factual information to dispel misconceptions.</p>
+        </a>
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <button class="dropbtn">🏥 Get Help</button>
+      <div class="dropdown-content">
+        <a href="support-centers.html">
+          <h3>Local Support Centers</h3>
+          <p>List of nearby centers offering counseling, rehabilitation, and support services for individuals struggling with substance use.</p>
+        </a>
+        <a href="hotlines.html">
+          <h3>Hotlines</h3>
+          <p>Emergency and support hotlines available 24/7 for immediate assistance.</p>
+        </a>
+        <a href="resources.html">
+          <h3>Online Resources</h3>
+          <p>Access to reputable websites and online communities that provide information, support, and guidance.</p>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    Home | Progress | Settings
+  </footer>
+
+</body>
+</html>
